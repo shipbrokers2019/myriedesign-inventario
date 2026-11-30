@@ -2,7 +2,7 @@
    Archivos propios: primero internet (siempre la versión nueva); si falla, reintenta una vez
    y luego usa la copia guardada. Solo las páginas (no los scripts) caen en index.html.
    Los datos y las fotos de Supabase nunca se guardan aquí: siempre vienen en vivo. */
-const CACHE = "myriedesign-v2";
+const CACHE = "myriedesign-v3";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "config.js", "vendor/supabase.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png"];
 
